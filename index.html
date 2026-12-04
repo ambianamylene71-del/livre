@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion Bibliotheque</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <h1>Ma bibliotheque</h1>
+    <div class="boite">
+        <h2>Ajouter un livre</h2>
+        <input type="text" id="titre"placeholder="titre du livre">
+        <input type="text" id="auteur"placehoder="Auteur du livre">
+        <select id="categorie">
+            <option value="Roman">Roman</option>
+            <option value="Science">Science</option>
+            <option value="Histoire">Histoire</option>
+            <option value="Bande Desinee">Bande Dessinee</option>
+            <option value="Ecole">Ecole</option>
+            <option value="Autre">Autre</option>
+        </select>
+        <input type="text"id="recherche"placeholder="rechercher un titre...">
+    </div>
+    <table id="tableau">
+        <thead>
+            <tr>
+                <th>Titre</th>
+                <th>Auteur</th>
+                <th>Categorie</th>
+                <th>Annee</th>
+                <th>Disponible</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tboby id="liste-livres">
+            <tr><td>L'etranger</td><td>Albert Cambus</td><td>Roman</td></td><td>1942</td><td>Oui</td><td><button class="btn-supprimer">Supprimer</button></td></tr>
+            <tr><td>Une nreve histoire du temps</td></tr>Stephen Hawking</td><td>Science</td><td>1988</td><td>oui</td><td><button class="btn-supprimer">Supprimer</button></td></tr>
+            <tr><td>La Segonde Guerre mondiale</td><td>Antony beevor</td><td>Histoire</td><td>2012</td><td>nom</td><td><button class="btn-supprimer">Supprimer</button></button></td></tr>
+            <tr><td>Apprendre python</td><td>Fabien Brisset</td><td>Informatique</td><td>2021</td><td>oui</td><td><button class="btn-supprimer">Supprimer</button></td></tr>
+        </tbody>
+    </table>
+    <h2>Ajouter un livre</h2>
+    <input type="text"id="titre"placeholder="Titre">
+    <input type="text"id="auteur"plaveholder="Auteur">
+    <eslect id="categorie">
+        <option>Roman</option><option>Sience</option><option>Histoire</option>
+        <option>biographie</option>
+        </eslect>
+        <input type ="number" id="annee" placeholder="Annee">
+        <eslect id="dispo"><option>Oui</option><option>Nom</option></eslect>
+        <button id="btn-ajouter">Ajouter</button>
+<script scr="script.js"></script>
+</body>
+</html>
